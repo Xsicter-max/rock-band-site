@@ -19,11 +19,11 @@
 
 3. Запустить сервер:
    cd backend
-   uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
+   uvicorn app.main:app --reload --host 0.0.0.0 --port 8001
 
 4. Открыть в браузере:
-   http://localhost:8000/        — сайт
-   http://localhost:8000/docs    — Swagger (документация API)
+   http://localhost:8001/        — сайт
+   http://localhost:8001/docs    — Swagger (документация API)
 
 ## Тестовый администратор
 
